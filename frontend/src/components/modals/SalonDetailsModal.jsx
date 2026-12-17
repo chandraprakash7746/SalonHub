@@ -1,11 +1,30 @@
+import { useEffect } from "react";
 
 
 const SalonDetailsModal = ({salon, onClose}) => {
-  if(!salon) return null;
+  // if(!salon) return null;
+
+  useEffect(() => {
+    function handleKeyDown(event){
+      if(event.key === "Escape"){
+        onClose();
+      }
+    }
+    window.addEventListener("keydown", handleKeyDown);
+
+    return () => {
+      window.removeEventListener("keydown", handleKeyDown);
+       
+    }
+  }, [onClose]);
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4">
-            <div className="relative w-full max-w-lg overflow-hidden rounded-2xl bg-white shadow-2xl">
+    <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50 p-4"
+    onClick={onClose}
+    >
+            <div className="relative w-full max-w-lg overflow-hidden rounded-2xl bg-white shadow-2xl"
+            onClick={(event) => event.stopPropagation()}
+            >
               {/* Salon Image */}
               <div className="h-56 w-full">
                 <img
