@@ -1,49 +1,11 @@
 import { useState } from "react";
 import SalonCard from "../components/SalonCard";
 import SalonDetailsModal from "../components/modals/SalonDetailsModal";
+import { salons } from "../data/salons";
 
 function HomeScreen() {
   const [selectedSalon, setSelectedSalon] = useState(null);
-  const salons = [
-    {
-      id: 1,
-      name: "Style Studio",
-      rating: 4.8,
-      reviews: 120,
-      location: "MP Nagar, Bhopal",
-      distance: "2.1 km",
-      startingPrice: 299,
-      image:
-        "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=900",
-      services: ["Haircut", "Hair Spa", "Beard Styling"],
-      badge: "Top Rated",
-    },
-    {
-      id: 2,
-      name: "Glow Lounge",
-      rating: 4.5,
-      reviews: 85,
-      location: "Vijay Nagar, Indore",
-      distance: "1.5 km",
-      startingPrice: 399,
-      image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900",
-      services: ["Facial", "Skin Care", "Makeup"],
-      badge: "Popular",
-    },
-    {
-      id: 3,
-      name: "Royal Salon",
-      rating: 4.9,
-      reviews: 143,
-      location: "New Market, Bhopal",
-      distance: "3.0 km",
-      startingPrice: 249,
-      image:
-        "https://images.unsplash.com/photo-1633681926022-84c23e8cb2d5?w=900",
-      services: ["Haircut", "Beard Trim", "Hair Spa"],
-      badge: "Best Rated",
-    },
-  ];
+  
 
   return (
     <main className="min-h-screen bg-[#FAF8F5] px-4 py-10 sm:px-6 lg:px-8">
