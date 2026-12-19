@@ -21,7 +21,7 @@ export const salons = [
       distance: "1.5 km",
       startingPrice: 399,
       image: "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=900",
-      services: ["Facial", "Skin Care", "Makeup"],
+      services: ["Facial", "Skin Care", "Makeup", "Hair cut", "Beard Styling"],
       badge: "Popular",
     },
     {
